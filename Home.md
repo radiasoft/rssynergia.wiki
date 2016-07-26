@@ -8,10 +8,10 @@ To get started you will need to log into jupyter.radiasoft.org using a GitHub ac
 
 You can then add several of our repos to get started using Synergia in a notebook. You'll want to do:
 
-(Make sure both are placed in the same directory)
-
-'git clone https://github.com/radiasoft/rssynergia'
-'git clone https://github.com/radiasoft/ioptics'
+    > mkdir my_directory_name
+    > cd my_directory_name
+    > git clone https://github.com/radiasoft/rssynergia
+    > git clone https://github.com/radiasoft/ioptics
 
 The 'rssynergia' repo contains an 'examples' folder with several notebooks showing the running of Synergia and subsequent data analysis. The best places to start are probably either the 'drift_expansion' or 'iota_examples' folders. 
 
